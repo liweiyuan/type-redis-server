@@ -1,0 +1,14 @@
+{
+  "server": {
+    "port": 6379
+  },
+  "logger": {
+    "level": "info",
+    "file": {
+      "error": "logs/error.log",
+      "combined": "logs/combined.log",
+      "maxSize": "10MB",
+      "maxFiles": 10
+    }
+  }
+}
